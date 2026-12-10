@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-180429-F082-Counterexample-to-the-printed-multiplier-domain-of-Conjecture-1",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "In $\\mathbb Z/13\\mathbb Z$, the set $\\{2,10\\}$ is a perfect $2$-spanning set (the map $(x,y)\\mapsto 2x+10y$ is a bijection from $\\{|x|+|y|\\le2\\}$ onto $\\mathbb Z/13$). Moreover $\\{2,10\\}=5\\{2,3\\}$, but $\\{2,10\\}\\ne d\\{2,3\\}$ for every $0\\le d\\le4$.",
+          "title": "Counterexample to the printed multiplier domain of Conjecture 1.10: $\\{2,10\\}$ in $\\mathbb Z/13$",
+          "value": "Bajnok–Beatty Conjecture 1.10 describes perfect sets as multiples of a standard one; this example shows the printed multiplier domain is too small and should be the unit group $(\\mathbb Z_{2s^2+2s+1})^\\times$.\n\nA direct finite computation: the values $0,\\pm2,\\pm10,\\pm4,\\pm20,\\pm12,\\pm8$ give all thirteen residues mod 13, so $\\{2,10\\}$ is perfect; and $5\\cdot2=10$, $5\\cdot3=15\\equiv2$, while no $d\\le4$ gives the same set."
+        },
+        "zh": {
+          "statement": "在 $\\mathbb Z/13\\mathbb Z$ 中,集合 $\\{2,10\\}$ 是完美 $2$-生成集(映射 $(x,y)\\mapsto 2x+10y$ 是 $\\{|x|+|y|\\le2\\}$ 到 $\\mathbb Z/13$ 上的双射)。并且 $\\{2,10\\}=5\\{2,3\\}$,但对每个 $0\\le d\\le4$ 都有 $\\{2,10\\}\\ne d\\{2,3\\}$。",
+          "title": "猜想 1.10 中所印乘子范围的反例:$\\mathbb Z/13$ 中的 $\\{2,10\\}$",
+          "value": "Bajnok–Beatty 猜想 1.10 把完美集描述为标准集的倍数;此例说明所印的乘子范围过小,应为单位群 $(\\mathbb Z_{2s^2+2s+1})^\\times$。\n\n这是一个直接的有限计算:值 $0,\\pm2,\\pm10,\\pm4,\\pm20,\\pm12,\\pm8$ 给出模 13 的全部十三个剩余,故 $\\{2,10\\}$ 是完美的;且 $5\\cdot2=10$,$5\\cdot3=15\\equiv2$,而没有 $d\\le4$ 给出同一集合。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 19988..20180 sha256 4cdbed5ac45765923d476d090e582b0f01f20c2175ac90e13df5c0653e2e4219",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23931730\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23931731\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 19914, \"sha256\": \"64ea5cfdeed1218940783c144c01fd4515f45497ea15a837fc19d41d4bd4c043\", \"url\": \"/api/v1/collected-papers/bajnok-beatty-original-conjecture-4-1/files/source?version=2\"}, \"work\": \"bajnok-beatty-original-conjecture-4-1\"}",
+        "revision": "b9f7cb9a8cd3fa26151d6829b46cdbd7ac28b5c9",
+        "sha256": "39af4a659d5a3d7e1b4ce1db6b0a37778611dab2ab4b3eaaddd8db4e40bb13ae"
+      },
+      "state": "preparing",
+      "target_digest": "f4111f70ddf7e47e1cc08e275e5cca7c9a9776091b9fe5fd361dc8d1b6336086"
+    }
+  }
 }
