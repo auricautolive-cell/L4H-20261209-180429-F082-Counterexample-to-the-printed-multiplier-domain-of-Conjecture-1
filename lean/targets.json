@@ -24,6 +24,30 @@
           "value": "Bajnok–Beatty 猜想 1.10 把完美集描述为标准集的倍数;此例说明所印的乘子范围过小,应为单位群 $(\\mathbb Z_{2s^2+2s+1})^\\times$。\n\n这是一个直接的有限计算:值 $0,\\pm2,\\pm10,\\pm4,\\pm20,\\pm12,\\pm8$ 给出模 13 的全部十三个剩余,故 $\\{2,10\\}$ 是完美的;且 $5\\cdot2=10$,$5\\cdot3=15\\equiv2$,而没有 $d\\le4$ 给出同一集合。"
         }
       },
+      "review": {
+        "boundary_cases": "Only $s=2$.",
+        "correspondence": {
+          "conclusion": "$\\{2,10\\}$ is a perfect 2-spanning set of $\\mathbb Z/13$; $\\{2,10\\}=5\\{2,3\\}$ with $5$ a unit mod 13; and $\\{2,10\\}\\ne\\{2d,3d\\}$ for every $0\\le d\\le4$. Hence the printed domain $d\\in\\mathbb Z_{2s+1}$ in Conjecture 1.10 is too small and must be $d\\in(\\mathbb Z_{2s^2+2s+1})^\\times$.",
+          "correspondence": "The concrete assertions are encoded literally: {2,10} is a perfect 2-spanning pair in ZMod 13 (I checked the 13 values 0,±2,±10,±4,±20,±12,±8 are distinct mod 13), {2,10} = {5·2, 5·3} with 5 a unit, and {2,10} ≠ {2d,3d} for d = 0,…,4 (the sets {0},{2,3},{4,6},{6,9},{8,12}). This is exactly the paper's counterexample to the printed multiplier domain; the corrected shape conjecture itself is correctly not claimed.",
+          "definitions": "Perfect two-element $s$-spanning set as in c8.",
+          "hypotheses": "None.",
+          "reviewer": "site-review-i_w8j3dTNkX8qYbBsr_EsTpIYpbJMci9rCUcmjykpIc",
+          "scope": "Original curated target direct-a92cfc78108d53d0e5a64070 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "In $\\mathbb Z/13\\mathbb Z$, the set $\\{2,10\\}$ is a perfect $2$-spanning set (the map $(x,y)\\mapsto 2x+10y$ is a bijection from $\\{|x|+|y|\\le2\\}$ onto $\\mathbb Z/13$). Moreover $\\{2,10\\}=5\\{2,3\\}$, but $\\{2,10\\}\\ne d\\{2,3\\}$ for every $0\\le d\\le4$."
+        },
+        "dependencies": "Direct computation.",
+        "domains": "$\\mathbb Z/13$; $d\\in\\{0,\\dots,4\\}$.",
+        "evidence": {
+          "audit_sha256": "ab1c2903ea82515ba6592fe380f6b2b813d031c3cce577dbf6ff30a791a19e05",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a63150892ec854c5d855f9240fb74e9d545a09642d0ecfd5c52fa4dfee5ea1c9"
+        },
+        "nonvacuity": "Concrete finite statement.",
+        "preparer": "site-publication-b9f7cb9a8cd3fa26151d6829b46cdbd7ac28b5c9",
+        "reviewer": "site-review-i_w8j3dTNkX8qYbBsr_EsTpIYpbJMci9rCUcmjykpIc",
+        "source_sha256": "39af4a659d5a3d7e1b4ce1db6b0a37778611dab2ab4b3eaaddd8db4e40bb13ae",
+        "target_digest": "f4111f70ddf7e47e1cc08e275e5cca7c9a9776091b9fe5fd361dc8d1b6336086"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "b9f7cb9a8cd3fa26151d6829b46cdbd7ac28b5c9",
         "sha256": "39af4a659d5a3d7e1b4ce1db6b0a37778611dab2ab4b3eaaddd8db4e40bb13ae"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f4111f70ddf7e47e1cc08e275e5cca7c9a9776091b9fe5fd361dc8d1b6336086"
     }
   }
